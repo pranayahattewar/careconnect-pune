@@ -1,0 +1,6 @@
+{
+  "name": "CareConnect",
+  "description": "Community Healthcare & Assistance Management System connecting patients, healthcare providers, and volunteers in Pune.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
